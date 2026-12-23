@@ -1,0 +1,19 @@
+[project]
+name = "comfyui-sonicbridge"
+description = "Replace 11.1 GB UMT5-XXL (Wan2.1/Wan2.2) and 5.2 GB Gemma-2-2B (Sana) with sub-320MB bilingual EN/ZH CrossLingualBridge nodes."
+version = "0.1.0"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "torch>=2.2",
+    "transformers>=4.46",
+    "huggingface_hub>=0.25",
+    "safetensors>=0.4",
+]
+
+[project.urls]
+Repository = "https://github.com/agentex-ai/ComfyUI-SonicBridge"
+
+[tool.comfy]
+PublisherId = "agentex-ai"
+DisplayName = "ComfyUI-SonicBridge"
+Icon = ""

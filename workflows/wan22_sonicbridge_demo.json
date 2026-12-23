@@ -1,0 +1,46 @@
+{
+  "last_node_id": 6,
+  "last_link_id": 6,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "SonicBridgeTextEncode",
+      "pos": [40, 80],
+      "size": [380, 180],
+      "properties": {"Node name for S&R": "SonicBridgeTextEncode"},
+      "widgets_values": [
+        "穿着红色背带的毛茸茸金色泰迪贵宾幼犬在明媚的阳光绿草地上欢快地向前奔跑",
+        "Wan (harrier-0.6b, Pro)",
+        "auto",
+        "cuda"
+      ],
+      "outputs": [{"name": "conditioning", "type": "CONDITIONING", "links": [1]}]
+    },
+    {
+      "id": 2,
+      "type": "SonicBridgeWanNegative",
+      "pos": [40, 300],
+      "size": [380, 120],
+      "properties": {"Node name for S&R": "SonicBridgeWanNegative"},
+      "widgets_values": [
+        "Wan (harrier-0.6b, Pro)",
+        "auto",
+        "cuda"
+      ],
+      "outputs": [{"name": "negative_conditioning", "type": "CONDITIONING", "links": [2]}]
+    },
+    {
+      "id": 3,
+      "type": "Note",
+      "pos": [460, 80],
+      "size": [420, 160],
+      "widgets_values": [
+        "Connect `conditioning` -> Positive and `negative_conditioning` -> Negative on your Wan2.1 / Wan2.2 KSampler or WanImageToVideo node.\n\nNo CLIPLoader or 11.1 GB UMT5-XXL required! Peak VRAM on Wan2.2-TI2V-5B drops to ~12.65 GB."
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "version": 0.4
+}

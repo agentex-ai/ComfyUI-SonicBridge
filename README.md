@@ -2,6 +2,8 @@
 
 Replace **`11.1 GB` `UMT5-XXL`** (Wan2.1 / Wan2.2) and **`5.2 GB` `Gemma-2-2B`** (Sana_Sprint_0.6B) inside ComfyUI with compact **bilingual EN+ZH (zero translator)** `SonicBridge` nodes from [`agentex-ai`](https://huggingface.co/agentex-ai).
 
+> **No GPU / Want to try it online?** Generate bilingual images & videos instantly on **[img.8ez.co](https://img.8ez.co/?utm_source=comfyui&utm_medium=readme&utm_campaign=sonicbridge)** (powered by our compressed `SonicBridge` + `SLiM-Q` stack).
+
 ## Features
 - **Saves `~11.1 GB` VRAM** on Wan2.1 / Wan2.2 workflows (skip `CLIPLoader` + `UMT5-XXL` completely!).
 - **Native English & Chinese prompts** with zero external translation step (`EN↔ZH` cosine **`0.9925–0.9943`**).
